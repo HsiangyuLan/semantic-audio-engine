@@ -1,0 +1,2 @@
+# 將 .vst3 / .vst / .dll 插件放入此目錄
+# 首次渲染時若此目錄無任何插件，系統自動 fallback 至內建 SineBank processor

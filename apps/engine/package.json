@@ -1,0 +1,29 @@
+{
+  "name": "@sae/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSP Engine 次網域 (cross-origin isolated)。掛載 SharedArrayBuffer + thermal-safe Audio Worker，僅作為 iframe 被主站 embed。",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --turbopack -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .next .turbo *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@sae/dsp-protocol": "workspace:*",
+    "next": "15.5.15",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.5",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.4",
+    "eslint-config-next": "15.5.15",
+    "typescript": "5.9.3"
+  }
+}

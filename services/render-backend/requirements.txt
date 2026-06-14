@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+dawdreamer
+scipy
+numpy
+pydantic
+pyfluidsynth
+requests
+tqdm
